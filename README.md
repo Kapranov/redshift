@@ -57,7 +57,7 @@ Because $t(z) \propto 1/H_0$, a lower $H_0$ produces an older universe at every 
 | $z = 1$ | $5.8456\text{ Gyr}$ | $5.6285\text{ Gyr}$ |
 | $z = 6$ | $0.9295\text{ Gyr}$ | $0.8949\text{ Gyr}$ |
 
-**Note:** $\sinh{\sqrt{x}}$ is algebraically identical to $\ln\left(\sqrt{x}+\sqrt{x+1}\right)$ and avoids floating-point precision loss at high redshifts.
+**Note:** $\sinh (\sqrt{x})$ is algebraically identical to $\ln\left(\sqrt{x}+\sqrt{x+1}\right)$ and avoids floating-point precision loss at high redshifts.
 
 ---
 
