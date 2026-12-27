@@ -101,11 +101,11 @@ $$
   and Baryon Acoustic Oscillations (DESI/SDSS) measure $\Omega_k=0.0007 \pm 0.0019$, showing our
   universe is spatially flat ($\Omega_{\text{tot}\approx 1}$) to within $\sim 0.2\%$.
 * Specific Named Sub-Models:
-  - Flat $\Lambda_\text{CDM} \ \Omega_m \approx 0.315, \ \Omega_\Lambda \approx 0.685, \ \Omega_k = 0$ (the modern standard).
-* Einstein–de Sitter (EdS): $\ \Omega_m = 1, \Omega_\Lambda = 0, \Omega_k = 0$
-  (flat, matter-only; age is simply $t_0=\frac{2}{3H_0}$
-* Milne Universe: $\ \Omega_m = 0, \Omega_\Lambda = 0, \Omega_k = 1$
-  (empty, maximally open; age is $t_0=\frac{1}{H_0}$)
+  - Flat $\Lambda_\text{CDM} \ \Omega_{m} \approx 0.315, \ \Omega_\Lambda \approx 0.685, \ \Omega_k = 0$ (the modern standard).
+* Einstein–de Sitter (EdS): $\ \Omega_{m} = 1, \ \Omega_\Lambda = 0, \ \Omega_k = 0$
+  (flat, matter-only; age is simply $t_{0} = \frac{2}{3H_0}$
+* Milne Universe: $\ \Omega_m = 0, \ \Omega_\Lambda = 0, \ \Omega_k = 1$
+  (empty, maximally open; age is $t_{0} = \frac{1}{H_0}$)
 
 | **Model** | **Matter ($\Omega_m$)** | **Dark Energy ($\Omega_\Lambda$)** | **Curvature ($\Omega_k$)** | **Status in Modern Cosmology** |
 |---|---|---|---|---|
