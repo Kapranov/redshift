@@ -99,7 +99,7 @@ $$
 
 * Standard Model ($\Lambda\text{CDM}$): Observations from the Cosmic Microwave Background (Planck)
   and Baryon Acoustic Oscillations (DESI/SDSS) measure $\Omega_k=0.0007 \pm 0.0019$, showing our
-  universe is spatially flat ($\Omega_{\text{tot}\approx 1}$) to within $\sim 0.2\%$.
+  universe is spatially flat ($\Omega_{\text{tot}\approx 1}$) to within $\sim 0.2\percent$.
 * Specific Named Sub-Models:
   - Flat $\Lambda_\text{CDM} \ \Omega_{m} \approx 0.315, \ \Omega_\Lambda \approx 0.685, \ \Omega_k = 0$ (the modern standard).
 * Einstein–de Sitter (EdS): $\ \Omega_{m} = 1, \ \Omega_\Lambda = 0, \ \Omega_k = 0$
