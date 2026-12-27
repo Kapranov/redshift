@@ -45,7 +45,7 @@ Using standard Planck 2018 parameters $\left(H_0 = 67.4, \ \Omega_m = 0.315,\ \O
 
 Here is a complete Fortran 90/95 program that lets the user choose between $H_0 = 64.7\text{ km s}^{-1}\text{ Mpc}^{-1}$ and $H_0 = 70.0\text{ km s}^{-1}\text{ Mpc}^{-1}$, enter any redshift $z$, and compute the age of the universe in billions of years $\left(\text{Gyr}\right)$.
 
-This uses the exact closed-form analytical solution for a flat $|Lambda\text{CDM}$ universe $left(\Omega_m = 0.315, \ \Omega_\Lambda = 0.685\right)$: `cosmic_age.f90`
+This uses the exact closed-form analytical solution for a flat $\Lambda\text{CDM}$ universe $left(\Omega_m = 0.315, \ \Omega_\Lambda = 0.685\right)$: `cosmic_age.f90`
 
 Sample Output Comparison ($\Omega_m = 0.315, \Omega_\Lambda = 0.685$)
 
