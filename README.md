@@ -55,15 +55,15 @@ Sample Output Comparison ($\Omega_m = 0.315, \Omega_\Lambda = 0.685$)
 
 Because $t(z) \infty 1/H_0$, a lower $H_0$ produces an older universe at every redshift:
 
-| Redshift $t(z)$ | Age at $H_0=64,5 \text{km/s/Mpc}$ | Age at $H_0=70.0\text{km/s/Mpc}$ |
+| Redshift $t(z)$ | Age at $H_0=64,5 \text{ km/s/Mpc}$ | Age at $H_0=70.0\text{ km/s/Mpc}$ |
 | :--- | :--- | :--- |
 | z = 0 | 14.3720 Gyr | 13.2838 Gyr |
 | z = 1 | 6.0896 Gyr | 5.6285 Gyr |
 | z = 6 | 0.9683 Gyr | 0.8949 Gyr |
 
-*(Note: $\operatorname{asinh}(\sqrt{x})$ is algebraically identical to
+(Note: $\sinh(\sqrt{x})$ is algebraically identical to
 $\ln \left(\sqrt{x}+\sqrt{x+1}\right)$ and avoids floating-point precision loss at high redshifts.)
-*
+
 
 In cosmology, the geometry and expansion history of the universe are categorized into three main spatial
 models based on the total energy density parameter $\left(\Omega_{\text{tot}}\right)$ and curvature parameter $\left(\Omega _{k}\right)$:
