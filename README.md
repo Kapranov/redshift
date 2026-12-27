@@ -20,7 +20,7 @@ $$
 * **$\Omega_m$**: Present-day matter density parameter ($\approx 0.315$).
 * **$\Omega_\Lambda$**: Present-day dark energy density parameter ($\approx 0.685$, where $\Omega_\Lambda = 1 - \Omega_m$ in a flat universe).
 
-(Note: At very high redshifts, $z \gtrsim 1000$, you also add a radiation density term $\Omega_r(1+z^{\prime})^4$ inside the square root.)
+Note: At very high redshifts, $z \gtrsim 1000$, you also add a radiation density term $\Omega_r(1+z^{\prime})^4$ inside the square root.
 
 ## 2. Analytical Approximation (Flat $\Lambda\text{CDM}$)
 
