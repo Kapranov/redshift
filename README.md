@@ -61,9 +61,8 @@ Because $t(z) \infty 1/H_0$, a lower $H_0$ produces an older universe at every r
 | z = 1 | 6.0896 Gyr | 5.6285 Gyr |
 | z = 6 | 0.9683 Gyr | 0.8949 Gyr |
 
-(Note: $\sinh(\sqrt{x})$ is algebraically identical to
-$\ln \left(\sqrt{x}+\sqrt{x+1}\right)$ and avoids floating-point precision loss at high redshifts.)
-
+Note: $\sinh(\sqrt{x})$ is algebraically identical to $\ln \left(\sqrt{x}+\sqrt{x+1}\right)$
+and avoids floating-point precision loss at high redshifts.
 
 In cosmology, the geometry and expansion history of the universe are categorized into three main spatial
 models based on the total energy density parameter $\left(\Omega_{\text{tot}}\right)$ and curvature parameter $\left(\Omega _{k}\right)$:
@@ -111,15 +110,14 @@ $$
 
 
 Here is the updated Fortran 90/95 program (`cosmic_age_models.f90`) that lets you
-choose both the Hubble constant ($H_0=64.7 \ \text{or} \ 70.0\text{km/s/Mpc}$)
+choose both the Hubble constant ($H_0=64.7 \ \text{or} \ 70.0\text{ km/s/Mpc}$)
 and the cosmological model (Flat $\Lambda\text{CDM}$, Einstein–de Sitter, Open/Closed non-flat models,
 or custom $\Omega_m, \Omega_\Lambda$).
 
 Because non-flat models ($\Omega_k \ne 0$) do not have a simple closed-form formula, this code
 uses a substitution $u = \frac{1}{1+z^{\prime}}$ (changing the infinite
 integral $\int^{\infty}_z dz^{\prime}$ into a clean finite integral
-$\int_0^{1/(1+z)}du$ and evaluates it accurately with Composite Simpson's Rule.
-
-`cosmic_age_models.f90`:
+$\int_0^{1/(1+z)}du$ and evaluates it accurately with Composite
+Simpson's Rule`: `cosmic_age_models.f90`:
 
 ### 5 Dec 2026 by Oleg G.Kapranov
