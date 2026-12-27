@@ -118,6 +118,6 @@ Because non-flat models ($\Omega_k \ne 0$) do not have a simple closed-form form
 uses a substitution $u = \frac{1}{1+z^{\prime}}$ (changing the infinite
 integral $\int^{\infty}_z dz^{\prime}$ into a clean finite integral
 $\int_0^{1/(1+z)}du$ and evaluates it accurately with Composite
-Simpson's Rule: `cosmic_age_models.f90`
+Simpson's Rule: `cosmic_age_models.f90`)
 
 ### 5 Dec 2026 by Oleg G.Kapranov
