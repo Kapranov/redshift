@@ -95,11 +95,11 @@ $$
 * **Einstein–de Sitter (EdS):** $\Omega_m = 1, \Omega_\Lambda = 0, \Omega_k = 0$ (flat, matter-only; age is simply $t_0 = \frac{2}{3H_0}$).
 * **Milne Universe:** $\Omega_m = 0, \Omega_\Lambda = 0, \Omega_k = 1$ (empty, maximally open; age is $t_0 = \frac{1}{H_0}$).
 
-| **Model** | **Matter ($\Omega_m$)** | **Dark Energy ($\Omega_\Lambda$)** | **Curvature ($\Omega_k$)** | **Status in Modern Cosmology** |
+| **Model** | **Matter $\Omega_m$** | **Dark Energy $\Omega_\Lambda$** | **Curvature $\Omega_k$** | **Status in Modern Cosmology** |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Standard Model ($\Lambda\text{CDM}$)** | $\approx 0.315$ | $\approx 0.685$ | $\approx 0$ (Flat) | **Describes the real universe.** Accounts for dark matter, dark energy, and accelerating expansion. |
+| **1. Standard Model $\Lambda\text{CDM}$** | $\approx 0.315$ | $\approx 0.685$ | $\approx 0$ (Flat) | **Describes the real universe.** Accounts for dark matter, dark energy, and accelerating expansion. |
 | **2. Specific Named Sub-Models** | Varies | Varies | Varies | **Limiting cases.** Simplifications used to model specific cosmic eras (e.g., radiation-dominated era) or test theoretical limits. |
-| **3. Einstein–de Sitter (EdS)** | $1.0$ | $0$ | $0$ (Flat) | **Outdated as a full model, useful for early eras.** Assumed a flat universe with matter only; ruled out for the modern universe because expansion is accelerating rather than slowing down. |
+| **3. Einstein–de Sitter EdS** | $1.0$ | $0$ | $0$ (Flat) | **Outdated as a full model, useful for early eras.** Assumed a flat universe with matter only; ruled out for the modern universe because expansion is accelerating rather than slowing down. |
 | **4. Milne Universe** | $0$ | $0$ | $1.0$ (Open) | **Purely theoretical / empty.** Describes a completely empty universe with zero gravity; useful as a mathematical baseline for testing relativity, not physical reality. |
 
 Here is the updated Fortran 90/95 program (`cosmic_age_models.f90`) that lets you choose both the Hubble constant ($H_0 = 67.4\text{ or }70.0\text{ km s}^{-1}\text{ Mpc}^{-1}$) and the cosmological model (Flat $\Lambda\text{CDM}$, Einstein–de Sitter, Open/Closed non-flat models, or custom $\Omega_m, \Omega_\Lambda$).
