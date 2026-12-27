@@ -101,8 +101,7 @@ $$
   and Baryon Acoustic Oscillations (DESI/SDSS) measure $\Omega_k=0.0007 \pm 0.0019$, showing our
   universe is spatially flat ($\Omega_{\text{tot}\approx 1}$) to within $\sim 0.2\%$.
 * Specific Named Sub-Models:
-  - Flat $\Lambda_text{CDM}$ $\Omega_m \approx 0.315, \Omega_\Lambda
-    \approx 0.685, \Omega_k = 0$ (the modern standard).
+  - Flat $\Lambda_\text{CDM} \Omega_m \approx 0.315, \Omega_\Lambda \approx 0.685, \Omega_k = 0$ (the modern standard).
 * Einstein–de Sitter (EdS): $\Omega_m = 1, \Omega_\Lambda = 0, \Omega_k = 0$
   (flat, matter-only; age is simply $t_0=\frac{2}{3H_0}$
 * Milne Universe: $\Omega_m = 0, \Omega_\Lambda = 0, \Omega_k = 1$
@@ -116,7 +115,7 @@ $$
 | **4. Milne Universe** | $0$ | $0$ | $1.0$ (Open) | **Purely theoretical / empty.** Describes a completely empty universe with zero gravity; useful as a mathematical baseline for testing relativity, not physical reality. |
 
 Here is the updated Fortran 90/95 program (`cosmic_age_models.f90`) that lets you
-choose both the Hubble constant ($H_0=64.7 \ \text{or} \ 70.0\text{ km/s/Mpc}$)
+choose both the Hubble constant ($H_0=64.7 \ \text{or} \ 70.0\text{ km/s on Mpc}$)
 and the cosmological model (Flat $\Lambda\text{CDM}$, Einstein–de Sitter, Open/Closed non-flat models,
 or custom $\Omega_m, \Omega_\Lambda$).
 
